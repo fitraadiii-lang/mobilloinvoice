@@ -1,0 +1,5 @@
+{
+  "name": "Mobillo Digital Manager",
+  "description": "Professional invoice generator for Mobillo Car Rental with live preview and PDF export.",
+  "requestFramePermissions": []
+}
